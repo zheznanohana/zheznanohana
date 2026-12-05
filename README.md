@@ -3,7 +3,7 @@
 设计玩法，构建系统。把想法变成可玩的体验、可用的产品。  
 *I design play and build systems — turning ideas into games people play and products people use.*
 
-[Portfolio · studiozhe.com](https://studiozhe.com) · [Blog · blog.studiozhe.com](https://blog.studiozhe.com) · [《虚妄余罪》网页试玩](https://xuwang-web-trial.pages.dev)
+[Portfolio · studiozhe.com](https://studiozhe.com) · [Blog · blog.studiozhe.com](https://blog.studiozhe.com) · [《虚妄余罪》网页试玩](https://xuwang-web-trial.pages.dev) · [Email · zhez25325@gmail.com](mailto:zhez25325@gmail.com)
 
 ---
 
@@ -16,7 +16,7 @@
 
 *从需求，到可运行的代码。*
 
-- [**nekodrop**](https://github.com/zheznanohana/nekodrop) — 直接用 Windows 笔记本自带的 Intel 无线网卡收发 AirDrop，同时保持正常 Wi-Fi 联网。
+- [**nekodrop**](https://github.com/zheznanohana/nekodrop) — 直接用 Windows 笔记本自带无线网卡（Intel / MediaTek / Realtek）原生收发 AirDrop，同时保持正常 Wi-Fi 联网，并打通安卓互传联盟、小米互传、Google Quick Share、华为分享与 LocalSend。
 - [**attesor**](https://github.com/zheznanohana/attesor) — 「反向 Rosetta」：加载 `arm64` Mach-O 与 Apple Silicon 用户态缓存，通过解释器 + `x86-64` JIT、系统调用模拟与 Metal 桥接，在 Intel Mac 上运行 `arm64` macOS 应用。
 - [**nekointelligence**](https://github.com/zheznanohana/nekointelligence) — 在 Intel Mac 上启用系统原生 Writing Tools，接入自己的 OpenAI 兼容模型接口。
 - [**NekoCardReader**](https://github.com/zheznanohana/NekoCardReader) — 本地优先的中日交通卡（交通联合 / Suica / PASMO）读取、长期档案与通勤足迹地图可视化工具。
