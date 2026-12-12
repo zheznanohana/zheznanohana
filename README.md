@@ -10,10 +10,13 @@
 
 [作品集](https://studiozhe.com) · [博客](https://blog.studiozhe.com) · [《虚妄余罪》网页试玩](https://xuwang-web-trial.pages.dev) · [邮箱](mailto:zhez25325@gmail.com)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,cpp,rust,py,js&theme=dark">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,rust,py,js&theme=light" height="32" alt="C#, C++, Rust, Python, JavaScript">
-</picture>
+<p>
+  <img src="assets/ai-claudecode.svg" width="32" height="32" alt="Claude Code" title="Claude Code">
+  <img src="assets/ai-codex.svg" width="32" height="32" alt="Codex" title="Codex">
+  <img src="assets/ai-antigravity.svg" width="32" height="32" alt="Antigravity" title="Antigravity">
+  <img src="assets/ai-gemini.svg" width="32" height="32" alt="Gemini" title="Gemini">
+  <img src="assets/ai-qwen.svg" width="32" height="32" alt="Qwen" title="Qwen">
+</p>
 
 #### 游戏与 AI
 
