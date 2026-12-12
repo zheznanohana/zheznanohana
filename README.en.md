@@ -1,8 +1,6 @@
 <p align="right"><sub><a href="README.md">简体中文</a> · <b>English</b></sub></p>
 
-<p align="center">
-  <a href="https://studiozhe.com"><img src="assets/collage.en.png" width="100%" alt="A collage by ZHE: Design play. Build systems."></a>
-</p>
+<p><a href="https://studiozhe.com"><img src="assets/collage/en-zhe.png" width="34.4048%" align="top" alt="Portfolio" title="Portfolio"></a><a href="https://xuwang-web-trial.pages.dev"><img src="assets/collage/en-xuwang.png" width="23.0952%" align="top" alt="Play 虚妄余罪" title="Play 虚妄余罪"></a><a href="https://github.com/zheznanohana/pi-chan"><img src="assets/collage/en-pichan.png" width="22.1429%" align="top" alt="Pi-chan" title="Pi-chan"></a><a href="https://github.com/zheznanohana/nekodrop"><img src="assets/collage/en-nekodrop.png" width="20.3571%" align="top" alt="nekodrop" title="nekodrop"></a><a href="https://github.com/zheznanohana/nekolink"><img src="assets/collage/en-nekolink.png" width="24.5238%" align="top" alt="nekolink" title="nekolink"></a><a href="https://blog.studiozhe.com"><img src="assets/collage/en-blog.png" width="22.2619%" align="top" alt="Blog" title="Blog"></a><a href="https://github.com/zheznanohana/pi-chan"><img src="assets/collage/en-pichan2.png" width="32.9762%" align="top" alt="Pi-chan" title="Pi-chan"></a><a href="https://github.com/zheznanohana/NekoCardReader"><img src="assets/collage/en-cardreader.png" width="20.2381%" align="top" alt="NekoCardReader" title="NekoCardReader"></a></p>
 
 <img src="assets/stars.svg" width="340" align="right" alt="Total GitHub stars">
 
