@@ -1,11 +1,12 @@
+<p align="right"><sub><b>简体中文</b> · <a href="README.en.md">English</a></sub></p>
+
 <p align="center">
   <a href="https://studiozhe.com"><img src="assets/collage.png" width="100%" alt="ZHE 的拼贴画：设计玩法，构建系统。"></a>
 </p>
 
 ### ZHE
 
-设计玩法，构建系统。把想法变成可玩的体验、可用的产品。  
-*I design play and build systems — turning ideas into games people play and products people use.*
+设计玩法，构建系统。把想法变成可玩的体验、可用的产品。
 
 [作品集](https://studiozhe.com) · [博客](https://blog.studiozhe.com) · [《虚妄余罪》网页试玩](https://xuwang-web-trial.pages.dev) · [邮箱](mailto:zhez25325@gmail.com)
 
@@ -14,7 +15,7 @@
   <img src="https://skillicons.dev/icons?i=cs,cpp,rust,py,js&theme=light" height="32" alt="C#, C++, Rust, Python, JavaScript">
 </picture>
 
-#### 游戏与 AI · Games & AI
+#### 游戏与 AI
 
 <table>
   <tr>
@@ -31,7 +32,7 @@
   </tr>
 </table>
 
-#### 工具与底层实验 · Tools & Systems
+#### 工具与底层实验
 
 <table>
   <tr>

@@ -1,0 +1,82 @@
+<p align="right"><sub><a href="README.md">简体中文</a> · <b>English</b></sub></p>
+
+<p align="center">
+  <a href="https://studiozhe.com"><img src="assets/collage.en.png" width="100%" alt="A collage by ZHE: Design play. Build systems."></a>
+</p>
+
+### ZHE
+
+I design play and build systems — turning ideas into games people play and products people use.
+
+[Portfolio](https://studiozhe.com) · [Blog](https://blog.studiozhe.com) · [Play 虚妄余罪 in the browser](https://xuwang-web-trial.pages.dev) · [Email](mailto:zhez25325@gmail.com)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,cpp,rust,py,js&theme=dark">
+  <img src="https://skillicons.dev/icons?i=cs,cpp,rust,py,js&theme=light" height="32" alt="C#, C++, Rust, Python, JavaScript">
+</picture>
+
+#### Games & AI
+
+<table>
+  <tr>
+    <td width="56"><img src="assets/xuwang.svg" width="36" height="36" alt=""></td>
+    <td width="308">
+      <a href="https://github.com/zheznanohana/Xuwang-Director-1.7B"><b>Xuwang-Director-1.7B</b></a><br>
+      <sub>A local AI director for the card-based SRPG 虚妄余罪: the model suggests, the rules decide</sub>
+    </td>
+    <td width="56"><img src="assets/pi-chan.png" width="36" height="36" alt=""></td>
+    <td width="308">
+      <a href="https://github.com/zheznanohana/pi-chan"><b>pi-chan</b></a><br>
+      <sub>An anime AI companion: talk an idea through, then hand it off as a dev task</sub>
+    </td>
+  </tr>
+</table>
+
+#### Tools & Systems
+
+<table>
+  <tr>
+    <td width="56"><img src="assets/nekodrop.png" width="36" height="36" alt=""></td>
+    <td width="308">
+      <a href="https://github.com/zheznanohana/nekodrop"><b>nekodrop</b></a><br>
+      <sub>Native AirDrop on Windows with the built-in Wi-Fi card, plus Android sharing</sub>
+    </td>
+    <td width="56"><img src="assets/attesor.svg" width="36" height="36" alt=""></td>
+    <td width="308">
+      <a href="https://github.com/zheznanohana/attesor"><b>attesor</b></a><br>
+      <sub>A reverse Rosetta: run arm64 macOS apps on Intel Macs</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="56"><img src="assets/nekointelligence.png" width="36" height="36" alt=""></td>
+    <td width="308">
+      <a href="https://github.com/zheznanohana/nekointelligence"><b>nekointelligence</b></a><br>
+      <sub>Apple’s Writing Tools on Intel Macs, with your own model</sub>
+    </td>
+    <td width="56"><img src="assets/cardreader.png" width="36" height="36" alt=""></td>
+    <td width="308">
+      <a href="https://github.com/zheznanohana/NekoCardReader"><b>NekoCardReader</b></a><br>
+      <sub>Read, archive and map Chinese and Japanese transit cards</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="56"><img src="assets/nekolink.png" width="36" height="36" alt=""></td>
+    <td width="308">
+      <a href="https://github.com/zheznanohana/nekolink"><b>nekolink</b></a><br>
+      <sub>iPhone notifications over Bluetooth to Windows, Telegram and email</sub>
+    </td>
+    <td width="56"><img src="assets/nekohub.png" width="36" height="36" alt=""></td>
+    <td width="308">
+      <a href="https://github.com/zheznanohana/NekoHub"><b>NekoHub</b></a><br>
+      <sub>One notification center for Windows, Web and Android</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>Also: <a href="https://github.com/zheznanohana/echo-seed">echo-seed</a>, a small tool for capturing ideas.</sub>
+
+*Observe with feeling, create with reason.*
+
+<p align="center">
+  <img src="https://count.getloli.com/@zheznanohana?name=zheznanohana&theme=moebooru&padding=5&darkmode=0" alt="Visitor counter">
+</p>
