@@ -16,6 +16,9 @@ I design play and build systems — turning ideas into games people play and pro
   <img src="assets/ai-antigravity.svg" width="32" height="32" alt="Antigravity" title="Antigravity">
   <img src="assets/ai-gemini.svg" width="32" height="32" alt="Gemini" title="Gemini">
   <img src="assets/ai-qwen.svg" width="32" height="32" alt="Qwen" title="Qwen">
+  <img src="assets/ai-cursor.svg" width="32" height="32" alt="Cursor" title="Cursor">
+  <img src="assets/ai-copilot.svg" width="32" height="32" alt="GitHub Copilot" title="GitHub Copilot">
+  <img src="assets/ai-deepseek.svg" width="32" height="32" alt="DeepSeek" title="DeepSeek">
 </p>
 
 #### Games & AI
