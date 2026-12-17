@@ -10,7 +10,7 @@
 <g transform="rotate(-2 300 108)">
 <rect x="196" y="66" width="206" height="66" rx="3" fill="#1d1b19"/>
 <path d="M226 79l6.2 12.9 14.2 1.9-10.4 9.9 2.6 14.1-12.6-6.9-12.6 6.9 2.6-14.1-10.4-9.9 14.2-1.9z" fill="#f2c14e"/>
-<text id="n" x="326" y="115" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="44" fill="#fbf6e8">4,014</text>
+<text id="n" x="326" y="115" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="44" fill="#fbf6e8">4,155</text>
 <text x="300" y="152" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#4c463d">stars collected so far</text>
 </g>
 <path d="M352 52l62-10 3 18-62 10z" fill="#7d8c4a" opacity=".75"/>
